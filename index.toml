@@ -83,7 +83,7 @@ metafile = true
 
 [[files]]
 file = "mods/neofftv.pw.toml"
-hash = "60584174bb8a389fb61f72a0d5cfc6da2aa40c1b9fe2994250b08f26e5eb1a3e"
+hash = "260eb34b7f199655cf865a5eedd1e36a73fd6f57c1d1731eb34cd9ca980a0e72"
 metafile = true
 
 [[files]]
@@ -93,7 +93,7 @@ metafile = true
 
 [[files]]
 file = "mods/replay-compat.pw.toml"
-hash = "c932c849fa1292b203b6450b1319493812c9effbc1468c21fe5b7dc4fdbd5e41"
+hash = "9d38a9ac49777d17e97d1a82e0fa24fa38ed2c315b55555636c6a4d9b738ff1e"
 metafile = true
 
 [[files]]

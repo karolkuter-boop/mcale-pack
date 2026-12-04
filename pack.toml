@@ -1,12 +1,12 @@
 name = "NeoFFTV Szpital"
 author = "FFTV"
-version = "1.42.64-hospital.313"
+version = "1.42.64-hospital.314"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "a4302d3cabd4c11028a31b6311638644f1caa6c4f4d81aa613f8f010763311bf"
+hash = "1e0518f3a61c766da50c4e7966a8640c15c306a4a5c15e66cefd91fbe44c4258"
 
 [versions]
 minecraft = "1.21.1"

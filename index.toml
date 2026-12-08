@@ -83,7 +83,7 @@ metafile = true
 
 [[files]]
 file = "mods/neofftv.pw.toml"
-hash = "c940483917418f3dfa43845b6dd06b1e501f41cfa5f9efeead075d8661cc4db6"
+hash = "bdb9708f8c78417d670807882ab66cc115797f3e166bd5a420eac8e42ecc778a"
 metafile = true
 
 [[files]]
@@ -93,7 +93,7 @@ metafile = true
 
 [[files]]
 file = "mods/replay-compat.pw.toml"
-hash = "fa4f6741b57245ef9e1399a1765486ca4b5302722a64593341e13852139b90a2"
+hash = "c83e61f502082ee13e03b01158f8c47e541a801cd756c9923086b4058517ccce"
 metafile = true
 
 [[files]]
@@ -123,7 +123,7 @@ metafile = true
 
 [[files]]
 file = "neofftv-waypoints.json"
-hash = "ecdf4bae7f0bc1b80c287980d4b5c7a64d9ebc40fe0356dd2df9bdfb5221eb16"
+hash = "3d5be14a2e486cd43486e07636bd3a9cb118ffc7fa55035214e1941c646dba12"
 
 [[files]]
 file = "options.txt"

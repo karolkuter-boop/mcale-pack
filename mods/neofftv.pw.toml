@@ -1,8 +1,8 @@
 name = "NeoFFTV"
-filename = "neofftv-1.42.64-hospital.335.jar"
+filename = "neofftv-1.42.64-hospital.336.jar"
 side = "both"
 
 [download]
-url = "https://github.com/karolkuter-boop/mcale-pack/releases/download/hospital-335-assets/neofftv-1.42.64-hospital.335.jar"
+url = "https://github.com/karolkuter-boop/mcale-pack/releases/download/hospital-336-assets/neofftv-1.42.64-hospital.336.jar"
 hash-format = "sha256"
-hash = "e44aa85ea53951baf20c2ecd3de354c72df75c40c6255e58b0900e5d30359046"
+hash = "a209da1f184193f926b3a0512b03a4f67514054ca6d2fb0d50a57e00bfb70dd7"

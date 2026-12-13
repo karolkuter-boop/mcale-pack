@@ -1,8 +1,8 @@
 name = "NeoFFTV Replay Compat"
-filename = "neofftv-replay-compat-1.0.167.jar"
+filename = "neofftv-replay-compat-1.0.168.jar"
 side = "client"
 
 [download]
-url = "https://github.com/karolkuter-boop/mcale-pack/releases/download/hospital-334-assets/neofftv-replay-compat-1.0.167.jar"
+url = "https://github.com/karolkuter-boop/mcale-pack/releases/download/hospital-335-assets/neofftv-replay-compat-1.0.168.jar"
 hash-format = "sha256"
-hash = "b3af5d27c5d0e6500cf917c992e5774e129aa4da5f4f7dfecd42141d2d9d4c2a"
+hash = "b90ad39ffe079ed20b823e6c1dd6c07567b04c93e81922773280ee1d838607f4"
